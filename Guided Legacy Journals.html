@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guided Legacy Journals</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Guided Legacy Journals help families capture memories, stories, and wisdom using gentle prompts in both a keepsake journal and a digital archive."
+  />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      scroll-behavior: smooth;
+      background-color: #fdf8f0;
+      color: #3a2c21;
+    }
+    h1, h2, h3, h4, h5, h6,
+    .font-serif {
+      font-family: "Playfair Display", serif;
+    }
+  </style>
+</head>
+<body class="bg-[#FDF8F0] text-[#3A2C21] antialiased">
+  <!-- Header -->
+  <header class="absolute top-0 left-0 right-0 z-20 p-4 sm:p-6">
+    <div class="container mx-auto flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <div class="w-9 h-9 rounded-full bg-[#E9DED1] flex items-center justify-center">
+          <span class="text-[#65451F] font-bold text-lg">GL</span>
+        </div>
+        <span class="text-xl sm:text-2xl font-bold text-white font-serif drop-shadow">
+          Guided Legacy
+        </span>
+      </div>
+
+      <nav class="hidden md:flex space-x-6">
+        <a href="#features" class="text-white hover:text-[#E9DED1] transition-colors text-sm font-medium">
+          Features
+        </a>
+        <a href="#products" class="text-white hover:text-[#E9DED1] transition-colors text-sm font-medium">
+          Our Journals
+        </a>
+        <a href="#stories" class="text-white hover:text-[#E9DED1] transition-colors text-sm font-medium">
+          For Your Family
+        </a>
+        <a href="#testimonials" class="text-white hover:text-[#E9DED1] transition-colors text-sm font-medium">
+          Testimonials
+        </a>
+      </nav>
+
+      <a
+        href="#cta"
+        class="hidden sm:inline-block bg-white text-[#65451F] font-semibold py-2 px-6 rounded-full hover:bg-opacity-90 transform hover:scale-105 transition duration-200 text-sm shadow-md"
+      >
+        Get Started
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative h-screen flex items-center justify-center text-white text-center overflow-hidden">
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black opacity-70 z-0"></div>
+
+    <!-- Background image (replace with your own) -->
+    <img
+      src="https://picsum.photos/seed/legacy/1920/1080"
+      alt="Grandparent and grandchild looking through an old photo album"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+
+    <!-- Hero content -->
+    <div class="relative z-10 px-4">
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-4 drop-shadow-lg">
+        Every Story Is a Legacy.<br class="hidden md:block" />Preserve Yours.
+      </h1>
+
+      <p class="max-w-3xl mx-auto text-base md:text-xl mb-8 font-light drop-shadow-md">
+        Guided Legacy Journals make it easy to capture the memories, lessons, and moments that shaped your life.
+        Thoughtful prompts help you or a loved one record a lifetime of stories—on paper or in a digital archive
+        your family can cherish for generations.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+        <a
+          href="#cta"
+          class="bg-[#E9DED1] text-[#65451F] font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-[#f4e4cf] transform hover:-translate-y-0.5 transition duration-200"
+        >
+          Start Your Journal
+        </a>
+        <a
+          href="#products"
+          class="border border-white/80 text-white font-medium py-3 px-8 rounded-full hover:bg-white/10 transform hover:-translate-y-0.5 transition duration-200"
+        >
+          Explore Journals
+        </a>
+      </div>
+
+      <div class="mt-8 text-sm text-white/80">
+        <p>Perfect for parents, grandparents, couples, and anyone who wants their story remembered.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="py-16 md:py-20 px-4 bg-[#F8F0E5]">
+    <div class="container mx-auto max-w-4xl text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-[#65451F]">
+        Your History Is a Treasure
+      </h2>
+      <p class="text-base md:text-lg text-[#5C4B3E] leading-loose">
+        In every family, there are stories that shape who we are—little moments, hard-earned lessons,
+        and expressions of love that might otherwise be forgotten.
+        Guided Legacy Journals help you document, celebrate, and preserve your family’s unique narrative
+        in a way that feels natural and warm, not overwhelming.
+      </p>
+    </div>
+  </section>
+
+  <!-- Products: Two Ways to Tell Your Story -->
+  <section id="products" class="py-16 md:py-20 px-4">
+    <div class="container mx-auto">
+      <div class="text-center mb-12 max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#65451F]">
+          Two Ways to Tell Your Story
+        </h2>
+        <p class="text-base md:text-lg text-[#5C4B3E] mt-4">
+          Whether you love the feel of a beautiful keepsake journal or the convenience of a secure digital archive,
+          Guided Legacy gives you simple, thoughtful tools that make capturing memories easier.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 md:gap-12 items-stretch">
+        <!-- Physical Keepsake Journal -->
+        <article class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-1 transition duration-200">
+          <img
+            src="https://picsum.photos/seed/journal/800/500"
+            alt="A linen-bound Guided Legacy Keepsake Journal on a wooden table"
+            class="w-full h-56 md:h-64 object-cover"
+          />
+          <div class="p-7 md:p-8 flex flex-col flex-1">
+            <h3 class="text-2xl md:text-3xl font-bold font-serif text-[#65451F] mb-3">
+              The Keepsake Journal
+            </h3>
+            <p class="text-[#5C4B3E] leading-relaxed mb-4">
+              A beautifully designed, heirloom-style journal with gentle prompts to guide you through
+              your memories. Thick paper, lay-flat binding, and thoughtfully organized sections make it
+              easy to write at your own pace and pass down as a tangible gift.
+            </p>
+            <ul class="list-disc list-inside text-sm md:text-base text-[#5C4B3E] space-y-1 mb-6">
+              <li>Guided questions about childhood, family, values, and milestones</li>
+              <li>Space for photos, letters, and handwritten reflections</li>
+              <li>Elegant design suitable for gifting to parents and grandparents</li>
+            </ul>
+            <a
+              href="#cta"
+              class="mt-auto inline-block bg-[#3A2C21] text-[#FDF8F0] font-semibold py-3 px-6 rounded-full text-center hover:bg-[#553B29] transition-colors duration-200"
+            >
+              Order Physical Journal
+            </a>
+          </div>
+        </article>
+
+        <!-- Digital Archive / Digital Journal -->
+        <article class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transform hover:-translate-y-1 transition duration-200">
+          <img
+            src="https://picsum.photos/seed/digital/800/500"
+            alt="A tablet and phone displaying a digital family journal interface"
+            class="w-full h-56 md:h-64 object-cover"
+          />
+          <div class="p-7 md:p-8 flex flex-col flex-1">
+            <h3 class="text-2xl md:text-3xl font-bold font-serif text-[#65451F] mb-3">
+              The Digital Legacy Archive
+            </h3>
+            <p class="text-[#5C4B3E] leading-relaxed mb-4">
+              A secure, easy-to-use digital journal experience based on the same guided prompts.
+              Capture stories with typed entries, photos, and even audio clips, then share them
+              with children and grandchildren—no special tech skills required.
+            </p>
+            <ul class="list-disc list-inside text-sm md:text-base text-[#5C4B3E] space-y-1 mb-6">
+              <li>Access from a phone, tablet, or computer</li>
+              <li>Upload photos, scans, and short audio recordings</li>
+              <li>Share selected stories with family members near or far</li>
+            </ul>
+            <a
+              href="#cta"
+              class="mt-auto inline-block bg-[#E9DED1] text-[#65451F] font-semibold py-3 px-6 rounded-full text-center hover:bg-[#f4e4cf] transition-colors duration-200"
+            >
+              Join Digital Waitlist
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16 md:py-20 px-4 bg-[#F8F0E5]">
+    <div class="container mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#65451F] mb-4">
+          Designed for Real Families, Not Perfect Writers
+        </h2>
+        <p class="text-base md:text-lg text-[#5C4B3E]">
+          You don’t need to be a storyteller to leave a meaningful legacy.
+          Each prompt is written to feel like a gentle conversation, helping you open up
+          without pressure or guilt.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">📖</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            Guided, Gentle Prompts
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            Thoughtfully crafted questions help you share stories about family, work, joy,
+            challenges, and life lessons—at a pace that feels comfortable.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">💬</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            Conversation Starters
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            Use the prompts in family time, visits with parents or grandparents,
+            or special gatherings to spark warm, meaningful conversations.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">❤️</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            Emotion-Focused, Not Just Facts
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            Prompts focus on what mattered most—how you felt, what you learned,
+            and how you changed—not just dates and events.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">📱</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            Device-Friendly Experience
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            The digital archive is easy to use on phones and tablets, so you can
+            record memories from the couch, the kitchen table, or even on a trip.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">🖼️</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            Photo & Media Friendly
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            Add photos, scanned letters, and even short audio clips in the
+            digital version to bring your stories to life for future generations.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="bg-[#fffefb] p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-200">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#E9DED1] rounded-full mb-4">
+            <span class="text-xl">👨‍👩‍👧‍👦</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 font-serif text-[#65451F]">
+            For the Whole Family
+          </h3>
+          <p class="text-[#5C4B3E] leading-relaxed text-sm md:text-base">
+            Designed for individuals, couples, or families to fill out together,
+            creating a shared record of your family’s journey over the years.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple 4-Step Process -->
+  <section class="py-16 md:py-20 px-4">
+    <div class="container mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#65451F] mb-4">
+          How Guided Legacy Works
+        </h2>
+        <p class="text-base md:text-lg text-[#5C4B3E]">
+          We’ve kept the process simple so you can focus on what matters most:
+          remembering the good in your life and passing those stories on.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#E9DED1] p-5 rounded-full mb-4">
+            <span class="text-2xl">📘</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">1. Choose Your Path</h3>
+          <p class="text-sm md:text-base text-[#5C4B3E]">
+            Select the physical Keepsake Journal, the Digital Archive, or both.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <div class="bg-[#E9DED1] p-5 rounded-full mb-4">
+            <span class="text-2xl">💡</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">2. Spark Conversation</h3>
+          <p class="text-sm md:text-base text-[#5C4B3E]">
+            Use the prompts during quiet moments, visits, or family time to draw out stories.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <div class="bg-[#E9DED1] p-5 rounded-full mb-4">
+            <span class="text-2xl">✍️</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">3. Capture the Stories</h3>
+          <p class="text-sm md:text-base text-[#5C4B3E]">
+            Write, type, or record simple answers—no need for perfect wording.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <div class="bg-[#E9DED1] p-5 rounded-full mb-4">
+            <span class="text-2xl">🌿</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">4. Share the Legacy</h3>
+          <p class="text-sm md:text-base text-[#5C4B3E]">
+            Pass on the journal or share selected digital entries with loved ones.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories / Use Cases -->
+  <section id="stories" class="py-16 md:py-20 px-4 bg-[#FDF8F0]">
+    <div class="container mx-auto max-w-5xl">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#65451F] mb-4">
+          Made for These Moments
+        </h2>
+        <p class="text-base md:text-lg text-[#5C4B3E]">
+          Guided Legacy Journals fit naturally into the rhythms of real life.
+          Here are just a few ways families are using them.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-semibold font-serif text-[#65451F] mb-3">
+            Grandparents Recording Their Journey
+          </h3>
+          <p class="text-sm md:text-base text-[#5C4B3E] mb-3">
+            A grandmother uses one or two prompts each week to record childhood memories,
+            key life experiences, and favorite sayings—so her grandchildren can “hear” her voice
+            in her own words.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-semibold font-serif text-[#65451F] mb-3">
+            Couples Building a Shared Story
+          </h3>
+          <p class="text-sm md:text-base text-[#5C4B3E] mb-3">
+            A married couple answers prompts together about how they met, how they’ve supported each other,
+            and what they’ve learned through trials—creating a record of their shared journey.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-semibold font-serif text-[#65451F] mb-3">
+            Families Preserving Their Heritage
+          </h3>
+          <p class="text-sm md:text-base text-[#5C4B3E] mb-3">
+            Parents use the journal during family time to talk about family history,
+            challenges they’ve overcome, and moments of support, helping children feel
+            connected to their roots and secure in who they are.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-16 md:py-20 px-4 bg-[#F8F0E5] relative overflow-hidden">
+    <div
+      class="absolute inset-0 opacity-40"
+      style="background-image: url('https://www.transparenttextures.com/patterns/az-subtle.png');"
+    ></div>
+
+    <div class="container mx-auto relative z-10 max-w-5xl">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#65451F] mb-4">
+          What Families Are Saying
+        </h2>
+        <p class="text-base md:text-lg text-[#5C4B3E]">
+          These are the kinds of comments people share after using Guided Legacy
+          prompts with loved ones.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white/90 backdrop-blur-sm rounded-xl shadow-md p-6">
+          <p class="text-sm md:text-base italic text-[#5C4B3E] mb-4">
+            “We thought we already knew all of Dad’s stories.
+            These questions brought out memories we had never heard before.
+            Now we have them in his handwriting.”
+          </p>
+          <p class="font-bold text-[#65451F] font-serif text-sm">— Sarah, daughter</p>
+        </div>
+
+        <div class="bg-white/90 backdrop-blur-sm rounded-xl shadow-md p-6">
+          <p class="text-sm md:text-base italic text-[#5C4B3E] mb-4">
+            “The prompts felt like a kind friend sitting with me.
+            I could write a little at a time and still feel like I was leaving something
+            meaningful for my grandchildren.”
+          </p>
+          <p class="font-bold text-[#65451F] font-serif text-sm">— Maria, grandmother</p>
+        </div>
+
+        <div class="bg-white/90 backdrop-blur-sm rounded-xl shadow-md p-6">
+          <p class="text-sm md:text-base italic text-[#5C4B3E] mb-4">
+            “We use a few questions during family time each month.
+            Our teenagers ask follow-up questions, and the conversations have helped
+            them see how meaningful our journey has been.”
+          </p>
+          <p class="font-bold text-[#65451F] font-serif text-sm">— James & Leah, parents</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="py-16 md:py-20 px-4">
+    <div class="container mx-auto max-w-5xl">
+      <div class="grid md:grid-cols-2 gap-10 items-center bg-white rounded-2xl shadow-xl p-8 md:p-10">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-[#65451F] mb-4">
+            Ready to Start Your Legacy?
+          </h2>
+          <p class="text-base md:text-lg text-[#5C4B3E] mb-5">
+            Whether you’re gifting a journal to a loved one or beginning your own,
+            now is the best time to start. A few honest lines today can become a priceless gift tomorrow.
+          </p>
+          <ul class="list-disc list-inside text-sm md:text-base text-[#5C4B3E] space-y-1 mb-6">
+            <li>Beautiful keepsake journal for handwritten stories</li>
+            <li>Digital archive for photos, audio, and typed memories</li>
+            <li>Gentle prompts that make it easy to begin</li>
+          </ul>
+          <p class="text-sm text-[#8B6E4F]">
+            Tip: Set aside just 15 minutes each week. You’ll be amazed
+            how quickly a lifetime of stories begins to take shape.
+          </p>
+        </div>
+
+        <!-- Simple “interest” form (non-functional placeholder) -->
+        <div class="bg-[#F8F0E5] rounded-xl p-6 md:p-7 shadow-inner">
+          <h3 class="text-xl font-semibold font-serif text-[#65451F] mb-4">
+            Get Updates & Ordering Info
+          </h3>
+          <p class="text-sm text-[#5C4B3E] mb-5">
+            Share your email, and we’ll send you:
+          </p>
+          <ul class="list-disc list-inside text-sm text-[#5C4B3E] space-y-1 mb-5">
+            <li>Ordering details for the Keepsake Journal</li>
+            <li>News about the Digital Legacy Archive launch</li>
+            <li>A free starter list of legacy prompts</li>
+          </ul>
+          <form class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-[#65451F] mb-1" for="name">
+                Name
+              </label>
+              <input
+                id="name"
+                type="text"
+                class="w-full rounded-lg border border-[#D1C2AE] px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#C0A57A]"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-[#65451F] mb-1" for="email">
+                Email
+              </label>
+              <input
+                id="email"
+                type="email"
+                class="w-full rounded-lg border border-[#D1C2AE] px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#C0A57A]"
+                placeholder="you@example.com"
+              />
+            </div>
+            <button
+              type="button"
+              class="w-full bg-[#3A2C21] text-[#FDF8F0] font-semibold py-2.5 rounded-full hover:bg-[#553B29] transition-colors text-sm"
+            >
+              Notify Me
+            </button>
+            <p class="text-[11px] text-[#8B6E4F] mt-2">
+              We respect your privacy and only use your email to share updates about Guided Legacy Journals.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-[#E0D2BE] py-6 px-4 bg-[#F8F0E5]">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-3 text-sm">
+      <p class="text-[#8B6E4F]">
+        © <span id="year"></span> Guided Legacy Journals. All rights reserved.
+      </p>
+      <div class="flex items-center gap-4 text-[#8B6E4F]">
+        <a href="#products" class="hover:text-[#65451F]">Journals</a>
+        <a href="#features" class="hover:text-[#65451F]">Features</a>
+        <a href="#cta" class="hover:text-[#65451F]">Get Started</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
